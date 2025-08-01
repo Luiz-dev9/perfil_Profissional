@@ -1,0 +1,55 @@
+*{
+    margin: o;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+.container{
+    margin-top: 1px;
+    border-radius: 5px;
+    color: white;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(43, 43, 43);
+    width: 320PX;
+}
+
+.image-hero img{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin-top: 30px;
+    margin-bottom: 20px;  
+}
+
+.usuario strong {
+  color: hsl(75, 94%, 57%);
+}
+
+.habilidades a{
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+}
+
+.bnt{
+   background-color: rgb(97, 97, 97);
+   border-radius: 8px;
+   margin: 10px 50px 10px ;
+   padding: 10px;
+   animation: bnt 1s infinite;
+}
+
+.bnt:hover{
+    background-color: hsl(75, 94%, 57%);
+}
